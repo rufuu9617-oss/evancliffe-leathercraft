@@ -319,6 +319,7 @@ window.SHOP = {
 ],
 "view": "leather",
 "shape": "belt",
+"mute": 1,
 "mlabel": "Note",
 "steps": [
 {
